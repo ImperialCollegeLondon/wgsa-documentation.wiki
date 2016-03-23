@@ -1,3 +1,3 @@
-== Resources and _S. aureus_-specific services
+# Resources and _S. aureus_-specific services
 
 text
