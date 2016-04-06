@@ -5,3 +5,17 @@ This Wiki provides information on the methods and resources used to create the W
 ## Current Species
 
 * [[Staphylococcus aureus]]
+
+* [[Typhi]]
+
+## Standard Methods
+
+[[Core Search]]
+
+[[Subtree Assignment]]
+
+[[Phylogenetic Scoring]]
+
+[[Antimicrobial Resistance]]
+
+
