@@ -10,7 +10,7 @@
 
 * All families with matching starts and ends (flat edges to the alignment, “perfect rectangles”) were used without alteration. The remaining families were aligned with MAFFT and processed to produce straight edges. For the majority of these families, variation in the gene boundaries were due to different potential start sites being used, while a much smaller number were due to alternative stop codons. In general a consensus-based approach was used to determine the likely start site. If there was uncertainty that a region was found in all genes, a representative sequence was searched against the original assemblies to confirm that it was present in all of them. It should be noted, especially with S. Typhi, that the vast majority of families agreed on gene start and end sites from the outset.
 
-Subsequently a single representative sequence is selected for each alignment (gene family) and searched against each of the references. Any family that did not return a full length match to each assembly was discarded. The purpose of this step is effectively identify families that can be joined into a single family and represented by a single sequence. This left ~1900 families for S. aureus and ~3950 for S. Typhi.
+* Subsequently a single representative sequence is selected for each alignment (gene family) and searched against each of the references. Any family that did not return a full length match to each assembly was discarded. The purpose of this step is effectively identify families that can be joined into a single family and represented by a single sequence. This left ~1900 families for S. aureus and ~3950 for S. Typhi.
 
 ## Searching the global core
 
