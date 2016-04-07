@@ -10,6 +10,8 @@ This Wiki provides information on the methods and resources used to create the W
 
 ## Standard Methods
 
+[[MLST Assignment]]
+
 [[Core Search]]
 
 [[Subtree Assignment]]
