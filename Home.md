@@ -14,6 +14,8 @@ This Wiki provides information on the methods and resources used to create the W
 
 [[Subtree Assignment]]
 
+[[Variation Filter]]
+
 [[Phylogenetic Scoring]]
 
 [[Antimicrobial Resistance]]
