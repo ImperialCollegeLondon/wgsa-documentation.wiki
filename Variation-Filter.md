@@ -18,3 +18,6 @@ The ideal threshold is still under investigation, and may change in the future, 
 
 1. The mutation rate is then scaled by multiplying by the number of nucleotides in the locus to produce an expected number of mutations. If the expected number is below 1 a minimum value of 1 is used.
 
+1. The expected value is used as the mean of a poisson curve and the cumulative probability of observing that many mutations or more is determined. Or the inverse of the number of mutations is below the mean (i.e. fewer may be observed than expected).
+
+1. Loci that fail to meet the threshold are noted and excluded from further comparisons.
