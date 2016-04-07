@@ -7,7 +7,7 @@
 
 * For each of the reference assemblies a core search has been pre-calculated and positions that vary from the reference genes noted. After the core search has been run on the query, these positions are searched for in the query assembly and each match counted. The reference assembly with the highest number of matches is selected as the best representative and the assembly assigned to that subgroup.
 
-## Generating the variable loci filter
+## Creating the variation filter
 
 * During the reference assignment task each locus is also screened for the total number of differences between the query and reference loci.
 * After the initial screen an average mutation rate across the genome is determined .
