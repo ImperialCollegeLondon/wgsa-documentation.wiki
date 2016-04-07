@@ -4,7 +4,9 @@ The variation filter is used to identify and remove loci that show an unusually 
 
 ## Determining the threshold
 
-The ideal threshold is still under investigation, and may change in the future, however the following approach is applied.
+The ideal threshold is still under investigation, and may change in the future, however the following approach is applied. For a given pair of assemblies we would expect to observe twice as many loci as the size of the core, so the first calculation is 1 / (2 x core families). At this point it would expected to use the number of comparisons in the calculation to further lower the threshold. However, this makes calculations between collections not directly comparable, so we use a fixed size of comparisons that takes into account the large number comparisons we expect to run in WGSA. Thus the final threshold calculation is:
+
+> 1 / (
 
 
 ## Creating the variation filter
