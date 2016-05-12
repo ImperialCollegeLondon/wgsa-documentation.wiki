@@ -14,6 +14,6 @@ To generate a score suitable for clustering related assemblies, WGSA compares va
 
 ### The Dendrogram.
 
-1. A dendrogram is then constructed by writing all scaled pairwise scores to a matrix, and running the APE ([Paradis et al](https://www.ncbi.nlm.nih.gov/pubmed/14734327)) package neighbour-joining implementation.
+1. A dendrogram is then constructed by writing all scaled pairwise scores to a matrix, and running the APE package ([Paradis et al](https://www.ncbi.nlm.nih.gov/pubmed/14734327)) neighbour-joining implementation.
 
-1. The resulting tree is then mid-point rooted using the phangorn ([KP Schliep](https://www.ncbi.nlm.nih.gov/pubmed/21169378)) package.
+1. The resulting tree is then mid-point rooted using the phangorn package ([KP Schliep](https://www.ncbi.nlm.nih.gov/pubmed/21169378)).
