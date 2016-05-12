@@ -14,4 +14,4 @@
 
 ## Searching the global core
 
-For gathering homologues from uploaded query assemblies, the library of representative sequences is searched with blastn and a percent identity gathering threshold is used. The threshold is determined as being slightly lower than the most diverse matches in the representatives(S. aureus - 80%, S. Typhi - 90%). Overlaps between matches of less than 40 nts are ignored
+For gathering homologues from uploaded query assemblies, the library of representative sequences is searched with blastn and a percent identity gathering threshold is used. The threshold is determined as being slightly lower than the most diverse matches in the representatives (S. aureus - 80%, S. Typhi - 90%). Overlaps between matches of less than 40 nts are ignored
