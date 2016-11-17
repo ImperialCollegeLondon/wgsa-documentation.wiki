@@ -2,6 +2,8 @@
 
 This Wiki provides information on the methods and resources used to create the WGSA genome sequence analytics platform.
 
+[[Supported Species]]
+
 ## Standard Methods
 
 [[MLST Assignment]]
@@ -15,5 +17,3 @@ This Wiki provides information on the methods and resources used to create the W
 [[Phylogenetic Scoring]]
 
 [[Antimicrobial Resistance]]
-
-
