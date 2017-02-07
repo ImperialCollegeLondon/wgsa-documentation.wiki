@@ -17,3 +17,7 @@ This Wiki provides information on the methods and resources used to create the W
 [[Phylogenetic Scoring]]
 
 [[Antimicrobial Resistance]]
+
+[[Genotyphi]]
+
+[[NG-MAST]]
