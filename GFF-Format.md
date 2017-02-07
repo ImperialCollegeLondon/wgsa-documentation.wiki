@@ -13,7 +13,5 @@ ContigB	WGSA_Core	CDS_region	32900	35301	86.03	-	1	ID=ContigB_32900-35301;Name=g
 ### Notes
 
 * The score (`{s}`) is the percent identity to the reference allele.
-
 * The `Name` attribute is the WGSA gene family name.
-
 * `Target` is the reference allele identifier and the start-end of the match.
