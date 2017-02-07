@@ -1,8 +1,8 @@
 ## MLST Assignment
 
-1. The reference MLST schema for each organism is imported into WGSA, along with representative loci.
+1. The reference MLST schema for each organism is imported into WGSA, along with representative loci. A SHA-1 hash digest of each sequence is generated to uniquely identify the allele.
 
-1. Each assembly is searched against the appropriate schema and matches compared to the schema to produce a set of loci assignments.
+1. Each assembly is searched against a representative of each locus from the appropriate schema using "blastn -perc_identity 70.0 -evalue 1.0E-40 -max_target_seqs 10 -penalty -1 -reward 1". The SHA-1 digest of each matching sequence is then compared to the schema to produce a set of loci assignments.
 
 1. The loci assignments are used to generate the ST code as according to the schema.
 
