@@ -1,4 +1,4 @@
-# The PAAR & SNPAR Protocols
+# The PAAR & SNPAR Protocols (PAARSNP)
 
 A mechanism for highlighting presence / absence of genes and SNPs implicated in antimicrobial resistance.
 
