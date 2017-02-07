@@ -31,3 +31,19 @@ ContigA	WGSA_MLST	genetic_marker	500     799	  98.5  +  	 1	ID=MLST_ContigA_500-
 * The `Name` attribute is the WGSA gene family name.
 * `Target` is the reference allele identifier and the start-end of the match.
 
+## PAARSNP Matches
+
+### Example
+```
+{seqid}	{source}	{type}	{start}	{end}	{s}	{strand}	{phase}	{attributes}
+ContigA	WGSA_PAAR	CDS	300	599	87.5	+	1	ID=PAAR_ContigA_300-599;Name=mecA;Target=mecA 1 399;Note=Methicillin;Evalue=1e-100;TargetLength=399
+ContigB	WGSA_SNPAR	CDS	200	499	99.5	+	1	ID=SNPAR_23S_RNA_1;Name=23S_RNA_1;Target=23S_RNA 1 399;Evalue=1e-120;TargetLength=399
+ContigB	WGSA_SNPAR	point_mutation	251	251	.	+	.	ID=SNPAR_23S_RNA_1_T52A;Name=23S_RNA_T52A;Parent=SNPAR_23S_RNA_1;Note=Erythromycin,Ciprofloxacin
+ContigB	WGSA_SNPAR	CDS	1000	3000	99.0	+	1	ID=SNPAR_cpA_1;Name=cipA_1;Target=cipA1 1 2001;Evalue=1e-140;TargetLength=2001
+ContigB	WGSA_SNPAR	point_mutation	1784	1784	.	+	.	ID=SNPAR_cpA_1_A262P;Name=cpA_A262P;Parent=SNPAR_cpA_1;Note=Cipidydoxin
+```
+
+### Notes on SNPAR
+
+* Consists of two components - (1) the match to the SNPAR genes (type=CDS) (2) the individual resistance mutations (type=point_mutation)
+* The CDS record describes the reference gene and match statistics. There can be 1 or more mutation records that cause an amino acid change leading to resistance. Each mutation should have a reference to a parent CDS feature.
