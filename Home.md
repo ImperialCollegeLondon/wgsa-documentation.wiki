@@ -21,3 +21,7 @@ This Wiki provides information on the methods and resources used to create the W
 [[Genotyphi]]
 
 [[NG-MAST]]
+
+## Formats
+
+[[GFF Format]]
