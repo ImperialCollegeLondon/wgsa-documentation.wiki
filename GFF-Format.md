@@ -15,3 +15,19 @@ ContigB	WGSA_Core	CDS_region	32900	35301	86.03	-	1	ID=ContigB_32900-35301;Name=g
 * The score (`{s}`) is the percent identity to the reference allele.
 * The `Name` attribute is the WGSA gene family name.
 * `Target` is the reference allele identifier and the start-end of the match.
+
+## MLST Matches
+
+### Example
+
+```
+{seqid}	{source}	{type}	       {start}	{end} {s} {strand}  {phase}	{attributes}
+ContigA	WGSA_MLST	genetic_marker	500     799	  98.5  +  	 1	ID=MLST_ContigA_500-799;Name=arcc;Target=arcc_1001 1 300;Note=Allele 1001;Evalue=1e-120
+```
+
+### Notes
+
+* The score (`{s}`) is the percent identity to the reference allele.
+* The `Name` attribute is the WGSA gene family name.
+* `Target` is the reference allele identifier and the start-end of the match.
+
