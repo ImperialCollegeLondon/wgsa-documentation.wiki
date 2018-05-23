@@ -2,7 +2,7 @@
 
 This Wiki provides information on the methods and resources used to create the WGSA genome sequence analytics platform.
 
-[[Privacy Statement And Terms Of Use]]
+[[Privacy Statement And Terms Of Service]]
 
 [[Supported Species]]
 
