@@ -1,6 +1,8 @@
-# WGSA Materials And Methods Wiki
+# WGSA Wiki
 
 This Wiki provides information on the methods and resources used to create the WGSA genome sequence analytics platform.
+
+[[Privacy Statement And Terms Of Use]]
 
 [[Supported Species]]
 
